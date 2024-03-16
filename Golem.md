@@ -9,6 +9,8 @@
 * Attack 3 is a rock throw, which slows\*
 * Spawns in a stonehenge-like structure which spawns in the plains and mountain biomes
 
+### Golem Arena
+
 ### Concept Art
 
 \* maybe not
